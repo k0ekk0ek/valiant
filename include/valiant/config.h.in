@@ -1,0 +1,26 @@
+/*
+ * config.h.in -- configuration header template
+ *
+ * Copyright (c) 2026, Jeroen Koekkoek
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ *
+ */
+#ifndef MF_CONFIG_H
+#define MF_CONFIG_H
+
+/* Define to 1 if you have the <endian.h> header file. */
+#cmakedefine HAVE_ENDIAN_H 1
+
+/* Wether or not to compile support for Haswell */
+#cmakedefine HAVE_HASWELL 1
+
+/* Wether or not to compile support for Westmere */
+#cmakedefine HAVE_WESTMERE 1
+
+/* Defines _XOPEN_SOURCE and _POSIX_C_SOURCE implicitly in features.h */
+#ifndef _DEFAULT_SOURCE
+# define _DEFAULT_SOURCE 1
+#endif
+
+#endif // MF_CONFIG_H
